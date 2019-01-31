@@ -21,9 +21,9 @@ On target server:
 * git init --bare --share=group xxx.git 
 * chown -R git.git /srv/git/xxx.git
 
-**#Once the ownership of repo is set, the repo is now ready to be cloned to your client machine.**
-**Add new stuff to git**
-
+  #Once the ownership of repo is set, the repo is now ready to be cloned to your client machine. Add new stuff to git
+**On client**
+***
 * cd mydata_folder
 * git init
 * git add .
@@ -32,8 +32,7 @@ On target server:
 #Ensure that xxx.git has been created on the centralised server. 
 * git pull origin master git push -u origin master
 
-**On client**
-***
+
 git clone kaloong@repo.mihome.lab:/srv/git/xxx.git mi 
 or 
 git clone git@repo.mihome.lab:/srv/git/xxx.git
