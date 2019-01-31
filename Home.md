@@ -22,8 +22,10 @@ On target server:
 * chown -R git.git /srv/git/xxx.git
 
   #Once the ownership of repo is set, the repo is now ready to be cloned to your client machine. Add new stuff to git
+
 **On client**
 ***
+
 * cd mydata_folder
 * git init
 * git add .
@@ -34,6 +36,7 @@ On target server:
 
 **To clone onto client**
 ***
+
 * git clone kaloong@repo.mihome.lab:/srv/git/xxx.git mi 
   or 
 * git clone git@repo.mihome.lab:/srv/git/xxx.git
