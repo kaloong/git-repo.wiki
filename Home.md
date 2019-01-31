@@ -1,23 +1,39 @@
-Create new centralized repo
+**Create new centralized repo**
 
-useradd git su - git
+On target server:
+***
 
-mkdir .ssh && chmod 700 .ssh
+* useradd git su - git
 
-cat >> .ssh/authorized_keys Our public keys here
+* mkdir .ssh && chmod 700 .ssh
 
-Control+D out when done chmod 600 .ssh/authorized_keys
+* cat >> .ssh/authorized_keys Our public keys here
 
-useradd -s /usr/bin/git-shell git mkdir -p /srv/git chown -R git.git /srv/git #ensure this ownership is done.
+* Control+D out when done chmod 600 .ssh/authorized_keys
 
-cd /srv/git usermod -G git kaloong
+* useradd -s /usr/bin/git-shell git 
+* mkdir -p /srv/git 
+* chown -R git.git /srv/git #ensure this ownership is done.
 
-git init --bare --share=group xxx.git chown -R git.git /srv/git/xxx.git
+* cd /srv/git 
+* usermod -G git kaloong
 
-#Once the ownership of repo is set, the repo is now ready to be cloned to your client machine.
-Add new stuff to git
+* git init --bare --share=group xxx.git 
+* chown -R git.git /srv/git/xxx.git
 
-cd mydata_folder git init git add . git commit -m "First commit" git remote add origin kaloong@repo.mihome.lab:/srv/git/xxx.git <- ensure that xxx.git has been created on the centralised server. git pull origin master git push -u origin master
-On client
+**#Once the ownership of repo is set, the repo is now ready to be cloned to your client machine.**
+**Add new stuff to git**
 
-git clone kaloong@repo.mihome.lab:/srv/git/xxx.git mi or git clone git@repo.mihome.lab:/srv/git/xxx.git
+* cd mydata_folder
+* git init
+* git add .
+* git commit -m "First commit"
+* git remote add origin kaloong@repo.mihome.lab:/srv/git/xxx.git 
+#Ensure that xxx.git has been created on the centralised server. 
+* git pull origin master git push -u origin master
+
+**On client**
+***
+git clone kaloong@repo.mihome.lab:/srv/git/xxx.git mi 
+or 
+git clone git@repo.mihome.lab:/srv/git/xxx.git
