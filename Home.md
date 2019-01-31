@@ -32,7 +32,8 @@ On target server:
 #Ensure that xxx.git has been created on the centralised server. 
 * git pull origin master git push -u origin master
 
-
-git clone kaloong@repo.mihome.lab:/srv/git/xxx.git mi 
-or 
-git clone git@repo.mihome.lab:/srv/git/xxx.git
+**To clone onto client**
+***
+* git clone kaloong@repo.mihome.lab:/srv/git/xxx.git mi 
+  or 
+* git clone git@repo.mihome.lab:/srv/git/xxx.git
